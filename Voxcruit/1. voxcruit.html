@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Voxcruit</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <style>
+    @font-face {
+      font-family: 'Sen-regular';
+      src: url('fonts/Sen-Regular.ttf') format('truetype');
+    }
+    @font-face {
+      font-family: 'Sen-medium';
+      src: url('fonts/Sen-Medium.ttf') format('truetype');
+    }
+    @font-face {
+      font-family: 'Sen-bold';
+      src: url('fonts/Sen-Bold.ttf') format('truetype');
+    }
+
+    body {
+      font-family: 'Sen-regular', sans-serif;
+      background-color: #f1f1f1;
+    }
+
+    .brand-logo img {
+      width: 200px;
+      padding: 17px;
+    }
+
+    .title-box .QA-Engineer {
+      font-size: 3rem;
+      color: #0d6efd;
+      font-family: 'Sen-bold';
+    }
+
+    .title-box .subtitles {
+      font-family: 'Sen-bold';
+      font-size: 1.2rem;
+    }
+
+    .info-box {
+      background-color: #ffffff;
+      border-radius: 1rem;
+      padding: 1rem 1.25rem;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    .info-title {
+      font-family: 'Sen-medium';
+      font-size: 1.1rem;
+      color: #6c757d;
+      margin-bottom: 0.25rem;
+    }
+
+    .info-value {
+      font-family: 'Sen-bold';
+      font-size: 1.1rem;
+      color: #000;
+    }
+
+    .upload-area {
+      border: 3px dashed #ccc;
+      border-radius: 15px;
+      padding: 20px;
+      background-color: #fafafa;
+    }
+    .col-lg-5{
+        margin-top: 44px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Logo -->
+  <div class="brand-logo bg-white">
+    <img src="images/voxcruit png.png" alt="Voxcruit Logo" />
+  </div>
+
+  <!-- Main container -->
+  <div class="container py-5">
+
+    <!-- Header -->
+    <div class="d-flex justify-content-between align-items-center mb-5 flex-wrap">
+      <div class="title-box">
+        <div class="QA-Engineer">QA Engineer</div>
+        <div class="subtitles text-muted d-flex gap-2">
+          <span>at</span> <span class="text-dark fw-bold">Penta Organization</span>
+        </div>
+      </div>
+
+      <button class="btn btn-primary rounded-pill d-flex align-items-center gap-2" data-bs-toggle="modal" data-bs-target="#resumeModal">
+        <img src="images/arrow-up-right-from-square-solid-full.svg" alt="" style="width: 1.4rem;" />
+        Apply Now
+      </button>
+    </div>
+
+    <!-- Content Row -->
+    <div class="row g-7">
+
+      <!-- Left Column: Job Description -->
+      <div class="col-lg-7">
+        <h4 class="fw-semibold mb-3" style="font-family:'Sen-medium'">Job Description</h4>
+
+        <div class="bg-white rounded-4 p-4 shadow-sm">
+
+          <p>
+            We are seeking a detail-oriented Manual Software Tester to join our team. In this role, you will be responsible for ensuring the quality and functionality of our software products through comprehensive testing. You will collaborate with developers and project managers to identify and resolve issues, contributing to the overall success of our projects.
+          </p>
+
+          <p>On-site · Full-time</p>
+
+          <p><b>Responsibilities:</b> <br>
+                - Design and execute test cases based on software requirements and specifications. <br>
+                - Identify, document, and track defects using appropriate tools. <br>
+                - Perform regression testing to ensure existing functionalities remain unaffected by new changes. <br>
+                - Collaborate with developers to understand software features and provide feedback on usability. <br>
+                - Participate in daily stand-ups and sprint planning meetings to discuss testing progress and challenges. <br>
+                - Prepare and maintain test documentation, including test plans and test reports. <br>
+                - Conduct exploratory testing to uncover potential issues not covered by test cases. <br>
+                - Assist in the development of automated testing scripts where applicable.
+            </p>
+
+          <p><b>Requirements:</b><br>
+            - Proven experience in manual software testing methodologies. <br>
+            - Strong understanding of software development life cycle (SDLC) and testing processes. <br>
+            - Familiarity with bug tracking and test management tools (e.g., JIRA, TestRail). <br>
+            - Ability to write clear and concise test cases and defect reports. <br>
+            - Excellent analytical and problem-solving skills. <br>
+            - Strong attention to detail and a commitment to quality. <br>
+            - Effective communication skills, both verbal and written. <br>
+            - Ability to work collaboratively in a team environment.
+          </p>
+
+          <p><b>Nice to Have:</b><br>
+            - Experience with automated testing tools (e.g., Selenium, QTP). <br>
+            - Knowledge of programming languages (e.g., Java, Python) for better collaboration with developers. <br>
+            - Familiarity with Agile methodologies. <br>
+            - Experience in performance and security testing. <br>
+            - Relevant certifications (e.g., ISTQB, CSTE) in software testing.
+          </p>
+
+          <p><b>Benefits:</b><br>
+            - Competitive salary and performance-based bonuses. <br>
+            - Comprehensive health, dental, and vision insurance. <br>
+            - Paid time off and flexible working hours. <br>
+            - Opportunities for professional development and training. <br>
+            - Supportive and inclusive work environment.
+          </p>
+        </div>
+      </div>
+
+      <!-- Right Column: Info Boxes -->
+      <div class="col-lg-5">
+        <div class="d-flex flex-column gap-3">
+
+          <div class="info-box">
+            <div class="info-title">Application Deadline</div>
+            <div class="info-value">12:00 PM (UTC+6:30) Friday, 12 September 2025</div>
+          </div>
+
+          <div class="info-box">
+            <div class="info-title">Location</div>
+            <div class="info-value">House no: 2, Road no: 24, Bonani, Dhaka</div>
+          </div>
+
+          <div class="info-box">
+            <div class="info-title">Work Mode</div>
+            <div class="info-value">On-site</div>
+          </div>
+
+          <div class="info-box">
+            <div class="info-title">Employment Type</div>
+            <div class="info-value">Full-time</div>
+          </div>
+
+          <div class="info-box">
+            <div class="info-title">Experience Level</div>
+            <div class="info-value">Mid Level</div>
+          </div>
+
+          <div class="info-box">
+            <div class="info-title">Interview Language</div>
+            <div class="info-value">English</div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Resume Upload Modal -->
+  <div class="modal fade" id="resumeModal" tabindex="-1" aria-labelledby="resumeModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content rounded-4 p-3">
+        <div class="modal-header border-0">
+          <div>
+            <h5 class="modal-title text-primary fw-bold">QA Engineer</h5>
+            <p class="mb-0 text-secondary">at Penta Organization</p>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+
+        <div class="modal-body">
+          <p class="fw-semibold mb-3">Please, upload your resume.</p>
+
+          <div class="upload-area text-center">
+            <div class="display-6">☁️</div>
+            <p class="mb-1">Choose a file or drag & drop it here</p>
+            <p class="text-muted small">PDF, DOC, DOCX up to 10 MB</p>
+
+            <input type="file" id="resumeInput" accept=".pdf,.doc,.docx" class="d-none" />
+            <button class="btn btn-primary btn-sm rounded-pill" onclick="document.getElementById('resumeInput').click()">Choose File</button>
+            <p id="fileName" class="text-muted small mt-2"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const fileInput = document.getElementById("resumeInput");
+    const fileNameText = document.getElementById("fileName");
+
+    fileInput.addEventListener("change", () => {
+      if (fileInput.files.length > 0) {
+        fileNameText.textContent = fileInput.files[0].name;
+      } else {
+        fileNameText.textContent = "";
+      }
+    });
+  </script>
+</body>
+</html>

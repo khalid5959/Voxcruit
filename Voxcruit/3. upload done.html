@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Upload Done</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <style>
+    body {
+      font-family: 'Sen-regular';
+      background-color: rgba(0, 0, 0, 0.5);
+    }
+
+    /* #region FONTS */
+    @font-face {
+      font-family: 'Sen-regular';
+      src: url('fonts/Sen-Regular.ttf') format('truetype');
+    }
+    @font-face {
+      font-family: 'Sen-medium';
+      src: url('fonts/Sen-Medium.ttf') format('truetype');
+    }
+    @font-face {
+      font-family: 'Sen-bold';
+      src: url('fonts/Sen-Bold.ttf') format('truetype');
+    }
+    /* #endregion */
+
+    /* ---------- Modal Size ---------- */
+    .modal-dialog {
+      max-width: 456px; /* same as previous modal (20% smaller) */
+    }
+
+    .modal-content {
+      border-radius: 16px;
+      padding: 32px 28px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+      animation: fadeIn 0.3s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.95); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    .modal-title {
+      font-family: 'Sen-bold';
+      font-size: 1.3rem;
+      color: #0D6EFD;
+      margin: 0;
+    }
+
+    .modal-subtitle {
+      color: #000;
+      font-size: 0.8rem;
+      margin-top: 2px;
+      font-family: 'Sen-medium';
+    }
+
+    .file-upload-box {
+      background-color: #EEF1F7;
+      border-radius: 8px;
+      padding: 24px;
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    .icon-text-box {
+      display: flex;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+
+    .file-icon img {
+      width: 40px;
+      margin-right: 20px;
+    }
+
+    .file-name {
+      font-weight: 600;
+      font-size: 0.9rem;
+      margin-bottom: 2px;
+      text-align: left;
+    }
+
+    .file-size {
+      font-size: 0.8rem;
+      color: #6c757d;
+      text-align: left;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .file-size img {
+      width: 16px;
+      height: 16px;
+    }
+
+    .modal-footer {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      border-top: none;
+      margin-top: 50px;
+    }
+
+    .cancel-btn, .submit-btn {
+      border: 1px solid rgb(182, 181, 181);
+      border-radius: 20px;
+      padding: 6px 26px;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: background-color 0.2s;
+      font-family: 'Sen-medium';
+    }
+
+    .cancel-btn {
+      background-color: #ffffff;
+      color: #ff0b0b;
+    }
+    .cancel-btn:hover {
+      background-color: #f2f2f2;
+    }
+
+    .submit-btn {
+      background-color: white;
+      color: #0D6EFD;
+    }
+    .submit-btn:hover {
+      background-color: #f2f2f2;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Bootstrap Modal -->
+  <div class="modal fade show" id="uploadDoneModal" tabindex="-1" aria-labelledby="uploadDoneModalLabel" aria-hidden="true" data-bs-backdrop="static">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+
+        <!-- Header -->
+        <div class="modal-header border-0">
+          <div>
+            <h5 class="modal-title">QA Engineer</h5>
+            <p class="modal-subtitle">at Penta Organization</p>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+
+        <!-- Body -->
+        <div class="modal-body">
+          <div class="file-upload-box">
+            <div class="icon-text-box">
+              <div class="file-icon">
+                <img src="images/pdf png.png" alt="PDF icon">
+              </div>
+              <div class="file-text">
+                <div class="file-name">my-cv.pdf</div>
+                <div class="file-size">
+                  120 KB of 120 KB •
+                  <img src="images/tick-circle.png" alt="tick icon"> Completed
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="modal-footer">
+          <button class="cancel-btn" data-bs-dismiss="modal">Cancel</button>
+          <button class="submit-btn">Submit</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Auto show modal on page load
+    document.addEventListener("DOMContentLoaded", function () {
+      const modal = new bootstrap.Modal(document.getElementById('uploadDoneModal'));
+      modal.show();
+    });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loading</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Sen-regular';
+      background-color: rgba(0, 0, 0, 0.5);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* #region FONTS */
+    @font-face {
+      font-family: 'Sen-regular';
+      src: url('fonts/Sen-Regular.ttf') format('truetype');
+    }
+    @font-face {
+      font-family: 'Sen-medium';
+      src: url('fonts/Sen-Medium.ttf') format('truetype');
+    }
+    @font-face {
+      font-family: 'Sen-bold';
+      src: url('fonts/Sen-Bold.ttf') format('truetype');
+    }
+    /* #endregion */
+
+    /* Modal container */
+    .modal-content {
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+      animation: fadeIn 0.3s ease;
+      padding: 25px 30px;
+    }
+
+    .loading-body {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-evenly;
+      text-align: center;
+      height: 275px; /* ~20% smaller than original 342px */
+      width: 500px;  /* ~20% smaller than 630px */
+      max-width: 90%;
+    }
+
+    .loading-text {
+      font-family: 'Sen-medium';
+      font-size: 1rem;
+      margin-top: 10px;
+    }
+
+    .ok-btn {
+      border: 1px solid #b6b5b5;
+      border-radius: 25px;
+      padding: 8px 32px;
+      font-size: 1rem;
+      font-family: 'Sen-medium';
+      background-color: #fff;
+      color: #0D6EFD;
+      transition: background-color 0.2s, transform 0.8s;
+      width: 100%;
+    }
+
+    .ok-btn:hover {
+      background-color: #f2f2f2;
+    }
+
+    .ok-btn:active {
+      transform: scale(1.05);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.95); }
+      to { opacity: 1; transform: scale(1); }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Bootstrap modal -->
+  <div class="modal fade show d-block" id="loadingModal" tabindex="-1" aria-labelledby="loadingModalLabel" aria-hidden="true" data-bs-backdrop="static" data-bs-keyboard="false">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="loading-body">
+          <div class="spinner-border text-primary" style="width: 3.2rem; height: 3.2rem;" role="status">
+            <span class="visually-hidden">Loading...</span>
+          </div>
+
+          <div class="loading-text">
+            Thank you for applying. If shortlisted, you’ll receive an email with a link to the AI interview. Please complete it before the closing date.
+          </div>
+
+          <div class="w-30">
+            <button class="ok-btn" data-bs-dismiss="modal">OK</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
